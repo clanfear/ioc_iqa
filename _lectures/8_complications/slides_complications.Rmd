@@ -112,13 +112,10 @@ Merged many datasets to test:
 ```{r}
 library(tidyverse)
 library(broom) 
-
 load(url("https://github.com/clanfear/built_environment_ce/raw/main/data/analytical_data/ccahs_block_analytical_unstd.RData")) #<<
 ```
 
-These are public replication data for [Lanfear, Charles C. (2022). Collective Efficacy and the Built Environment. *Criminology*, 60(2)](https://github.com/clanfear/built_environment_ce)
-
-These data describe:
+These are public replication data for [Lanfear, Charles C. (2022). Collective Efficacy and the Built Environment. *Criminology*, 60(2)](https://github.com/clanfear/built_environment_ce). They describe:
 
 * 1641 city blocks in 343 Chicago neighborhoods
 * Crime in 2004–2006
